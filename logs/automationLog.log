@@ -1,0 +1,310 @@
+11:35:11.811 [main] INFO  com.artoftesting.base.TestBase - Verifying successful login.
+11:35:11.921 [main] INFO  com.artoftesting.pages.SauceDemoLoginPage - Logging with username - standard_user  and password - secret_sauce
+11:38:01.527 [main] INFO  com.artoftesting.base.TestBase - Verifying successful login.
+11:38:01.630 [main] INFO  com.artoftesting.pages.SauceDemoLoginPage - Logging with username - standard_user  and password - secret_sauce
+11:38:02.259 [main] INFO  com.artoftesting.pages.SauceDemoLoginPage - Userentered username isstandard_user
+11:38:02.414 [main] INFO  com.artoftesting.pages.SauceDemoLoginPage - Userentered password issecret_sauce
+11:38:02.826 [main] INFO  com.artoftesting.pages.SauceDemoLoginPage - User clicked on Submit
+18:46:24.737 [main] INFO  com.artoftesting.base.TestBase - Verifying successful login.
+18:46:24.808 [main] INFO  com.artoftesting.pages.SauceDemoLoginPage - Logging with username - standard_user  and password - secret_sauce
+18:46:25.295 [main] INFO  com.artoftesting.pages.SauceDemoLoginPage - Userentered username isstandard_user
+18:46:25.481 [main] INFO  com.artoftesting.pages.SauceDemoLoginPage - Userentered password issecret_sauce
+18:46:25.917 [main] INFO  com.artoftesting.pages.SauceDemoLoginPage - User clicked on Submit
+18:50:05.845 [main] INFO  com.artoftesting.base.TestBase - Verifying successful login.
+18:50:05.925 [main] INFO  com.artoftesting.pages.SauceDemoLoginPage - Logging with username - standard_user  and password - secret_sauce
+18:50:06.524 [main] INFO  com.artoftesting.pages.SauceDemoLoginPage - Userentered username is standard_user
+18:50:06.641 [main] INFO  com.artoftesting.pages.SauceDemoLoginPage - Userentered password issecret_sauce
+18:50:17.039 [main] INFO  com.artoftesting.pages.SauceDemoLoginPage - User clicked on Submit
+19:14:05.730 [main] INFO  com.artoftesting.base.TestBase - Verifying successful login.
+19:14:05.813 [main] INFO  com.artoftesting.pages.SauceDemoLoginPage - Logging with username - standard_user  and password - secret_sauce
+19:14:06.326 [main] INFO  com.artoftesting.pages.SauceDemoLoginPage - Userentered username is standard_user
+19:14:06.516 [main] INFO  com.artoftesting.pages.SauceDemoLoginPage - Userentered password issecret_sauce
+19:14:07.004 [main] INFO  com.artoftesting.pages.SauceDemoLoginPage - User clicked on Submit
+00:46:21.736 [main] INFO  com.artoftesting.base.TestBase - Verifying successful login.
+00:46:21.772 [main] INFO  com.artoftesting.pages.SauceDemoLoginPage - Logging with username - standard_user  and password - secret_sauce
+00:46:21.935 [main] INFO  com.artoftesting.pages.SauceDemoLoginPage - Userentered username is standard_user
+00:46:22.015 [main] INFO  com.artoftesting.pages.SauceDemoLoginPage - Userentered password issecret_sauce
+00:46:22.423 [main] INFO  com.artoftesting.pages.SauceDemoLoginPage - User clicked on Submit
+00:46:22.769 [main] INFO  com.artoftesting.base.TestBase - Selected index isPrice (low to high)
+00:46:22.774 [main] INFO  com.artoftesting.base.TestBase - Title isSwag Labs
+00:48:47.039 [main] INFO  com.artoftesting.base.TestBase - Verifying successful login.
+00:48:47.181 [main] INFO  com.artoftesting.pages.SauceDemoLoginPage - Logging with username - standard_user  and password - secret_sauce
+00:48:47.838 [main] INFO  com.artoftesting.pages.SauceDemoLoginPage - Userentered username is standard_user
+00:48:48.015 [main] INFO  com.artoftesting.pages.SauceDemoLoginPage - Userentered password issecret_sauce
+00:48:48.434 [main] INFO  com.artoftesting.pages.SauceDemoLoginPage - User clicked on Submit
+00:48:48.792 [main] INFO  com.artoftesting.base.TestBase - Selected index isPrice (low to high)
+00:48:48.801 [main] INFO  com.artoftesting.base.TestBase - Title isSwag Labs
+17:21:50.555 [main] ERROR com.artoftesting.base.TestBase - the eleent is not clicked
+org.openqa.selenium.InvalidSelectorException: invalid selector: Unable to locate an element with the xpath expression //input[@id='continue']12333 because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//input[@id='continue']12333' is not a valid XPath expression.
+  (Session info: chrome=114.0.5735.199)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/invalid_selector_exception.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'DESKTOP-OJIJEQU', ip: '192.168.1.116', os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.4.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 114.0.5735.199, chrome: {chromedriverVersion: 114.0.5735.90 (386bc09e8f4f..., userDataDir: C:\Users\abhishek\AppData\L...}, goog:chromeOptions: {debuggerAddress: localhost:62238}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7b4c64cfeafe997e19eec577bd057c37
+*** Element info: {Using=xpath, value=//input[@id='continue']12333}
+	at com.artoftesting.pages.Amazon_Login.ClickonContinue(Amazon_Login.java:43) ~[test-classes/:?]
+	at com.artoftesting.test.Amazon_login.Amazon(Amazon_login.java:39) ~[test-classes/:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[?:?]
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133) ~[org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598) ~[org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173) ~[org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46) ~[org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824) ~[org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146) ~[org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146) ~[org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128) ~[org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511) [?:?]
+	at org.testng.TestRunner.privateRun(TestRunner.java:794) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.TestRunner.run(TestRunner.java:596) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:377) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:371) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:332) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.SuiteRunner.run(SuiteRunner.java:276) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:53) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:96) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1212) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1134) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.TestNG.runSuites(TestNG.java:1063) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.TestNG.run(TestNG.java:1031) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115) [testng-remote.jar:?]
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251) [testng-remote.jar:?]
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77) [testng-remote.jar:?]
+21:20:16.506 [main] ERROR com.artoftesting.base.TestBase - the eleent is not clicked
+org.openqa.selenium.InvalidSelectorException: invalid selector: Unable to locate an element with the xpath expression //input[@id='continue']+ because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//input[@id='continue']+' is not a valid XPath expression.
+  (Session info: chrome=114.0.5735.199)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/invalid_selector_exception.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'DESKTOP-OJIJEQU', ip: '192.168.1.116', os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.4.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 114.0.5735.199, chrome: {chromedriverVersion: 114.0.5735.90 (386bc09e8f4f..., userDataDir: C:\Users\abhishek\AppData\L...}, goog:chromeOptions: {debuggerAddress: localhost:55445}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 14490b4ea9fbc968d0c9d251f51a4251
+*** Element info: {Using=xpath, value=//input[@id='continue']+}
+	at com.artoftesting.pages.Amazon_Login.ClickonContinue(Amazon_Login.java:41) ~[test-classes/:?]
+	at com.artoftesting.test.Amazon_login.Amazon(Amazon_login.java:65) ~[test-classes/:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[?:?]
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133) ~[org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598) ~[org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173) ~[org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46) ~[org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824) ~[org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146) ~[org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146) ~[org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128) ~[org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511) [?:?]
+	at org.testng.TestRunner.privateRun(TestRunner.java:794) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.TestRunner.run(TestRunner.java:596) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:377) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:371) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:332) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.SuiteRunner.run(SuiteRunner.java:276) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:53) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:96) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1212) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1134) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.TestNG.runSuites(TestNG.java:1063) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.TestNG.run(TestNG.java:1031) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115) [testng-remote.jar:?]
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251) [testng-remote.jar:?]
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77) [testng-remote.jar:?]
+11:48:50.493 [main] INFO  com.artoftesting.base.TestBase - Window is switched to 79C027DADE2E5526CCDD76363021A9CA
+11:51:12.572 [main] INFO  com.artoftesting.base.TestBase - Window is switched to FC5D93D11270424ED7E1FFFC1E0F92C4
+12:14:01.758 [main] ERROR com.artoftesting.base.TestBase - Please enter URL
+12:19:06.222 [main] INFO  com.artoftesting.base.TestBase - The launched url is:https://www.amazon.in/
+12:25:02.406 [main] INFO  com.artoftesting.base.TestBase - The launched url is:https://www.amazon.in/
+13:13:47.160 [main] INFO  com.artoftesting.base.TestBase - The launched url is:https://www.amazon.in/
+14:23:46.060 [main] INFO  com.artoftesting.base.TestBase - The launched url is:https://www.amazon.in/
+15:04:30.896 [TestNG-test=Regression-2] INFO  com.artoftesting.base.TestBase - The launched url is:https://www.amazon.in/
+15:19:02.215 [main] INFO  com.artoftesting.base.TestBase - The launched url is:https://www.amazon.in/
+15:19:22.707 [main] INFO  com.artoftesting.base.TestBase - The launched url is:https://www.amazon.in/
+15:19:42.528 [main] INFO  com.artoftesting.base.TestBase - Window is switched to 3C3B393C150010DC867CADB0C1024994
+15:34:58.245 [main] INFO  com.artoftesting.base.TestBase - The launched url is:https://www.amazon.in/
+15:39:45.458 [TestNG-test=Regression-1] INFO  com.artoftesting.base.TestBase - The launched url is:https://www.amazon.in/
+15:42:46.657 [main] INFO  com.artoftesting.base.TestBase - The launched url is:https://www.amazon.in/
+15:43:21.019 [main] INFO  com.artoftesting.base.TestBase - The launched url is:https://www.amazon.in/
+15:44:39.269 [TestNG-test=Regression-1] INFO  com.artoftesting.base.TestBase - The launched url is:https://www.amazon.in/
+15:46:43.583 [main] INFO  com.artoftesting.base.TestBase - The launched url is:https://www.amazon.in/
+15:49:19.011 [main] INFO  com.artoftesting.base.TestBase - The launched url is:https://www.amazon.in/
+15:49:30.766 [main] INFO  com.artoftesting.base.TestBase - The launched url is:https://www.amazon.in/
+15:50:59.251 [main] INFO  com.artoftesting.base.TestBase - The launched url is:https://www.amazon.in/
+15:52:26.824 [main] INFO  com.artoftesting.base.TestBase - The launched url is:https://www.amazon.in/
+15:52:48.611 [main] INFO  com.artoftesting.base.TestBase - The launched url is:https://www.amazon.in/
+15:53:08.130 [main] INFO  com.artoftesting.base.TestBase - Window is switched to 98E744BA74D408A127E146DEDED65580
+16:02:08.212 [TestNG-test=Regression-1] INFO  com.artoftesting.base.TestBase - The launched url is:https://www.amazon.in/
+16:04:54.006 [main] INFO  com.artoftesting.base.TestBase - The launched url is:https://www.amazon.in/
+16:05:20.719 [main] INFO  com.artoftesting.base.TestBase - The launched url is:https://www.amazon.in/
+16:06:23.643 [main] INFO  com.artoftesting.base.TestBase - The launched url is:https://www.amazon.in/
+16:06:38.834 [main] INFO  com.artoftesting.base.TestBase - The launched url is:https://www.amazon.in/
+16:07:42.198 [main] INFO  com.artoftesting.base.TestBase - The launched url is:https://www.amazon.in/
+16:07:57.376 [main] INFO  com.artoftesting.base.TestBase - The launched url is:https://www.amazon.in/
+20:16:53.999 [main] INFO  com.artoftesting.base.TestBase - Window is switched to F7BE2E347F5B5204F59B362519A1DD39
+20:20:26.045 [main] INFO  com.artoftesting.base.TestBase - Window is switched to D75FCC01C85986A7009FD4E1C5CC47C2
+20:24:35.518 [main] INFO  com.artoftesting.base.TestBase - Window is switched to E405320CBA4084925283493EA97F420C
+20:28:05.692 [main] INFO  com.artoftesting.base.TestBase - Window is switched to 2464883BA8497743EE3ACA21D855A2AA
+20:38:23.871 [main] INFO  com.artoftesting.base.TestBase - Window is switched to 9A6DA0C56C04FCC4C80CD2E07360A0C3
+20:45:36.358 [main] INFO  com.artoftesting.base.TestBase - Window is switched to F16705DB321604D98C2084E02CC859E8
+20:48:07.671 [main] INFO  com.artoftesting.base.TestBase - Window is switched to 41D07613352E66D6885AA674D415991C
+20:51:04.250 [main] INFO  com.artoftesting.base.TestBase - Window is switched to 66BD79AFCD18B1CCF6CD1876CA8001C2
+20:58:08.700 [main] INFO  com.artoftesting.base.TestBase - Window is switched to 81A5CC6CBCD88FE65FEEC4F3C51FC988
+21:01:03.043 [main] INFO  com.artoftesting.base.TestBase - Window is switched to D04C3B553DFDC3337E72CD7ECDF781FE
+21:04:16.118 [main] INFO  com.artoftesting.base.TestBase - Window is switched to A5D4435C891D0ED2313459F74202CF79
+21:12:28.579 [main] INFO  com.artoftesting.base.TestBase - Window is switched to 0FF845286A698C78E434207F4EBCA4F1
+13:48:40.828 [main] INFO  com.artoftesting.base.TestBase - Window is switched to A8CCBE3D6872F1E5284FD9D47D2D7D36
+13:54:08.379 [main] INFO  com.artoftesting.base.TestBase - Verifying successful login.
+14:49:23.041 [main] INFO  com.artoftesting.base.TestBase - Window is switched to 4F4A846433352553F1CAF76624FD6BA0
+14:50:59.502 [main] INFO  com.artoftesting.base.TestBase - Window is switched to D5D2A2EBFF863E59963C6906FF70BF87
+15:10:24.752 [main] INFO  com.artoftesting.base.TestBase - Window is switched to AADE98EDC9751480A4745FDB329C0ED5
+15:29:50.503 [main] INFO  com.artoftesting.base.TestBase - Window is switched to 033B0BEA16EC20D237A1359989BC4CCA
+15:55:12.827 [main] INFO  com.artoftesting.base.TestBase - Window is switched to 141be9bb-4519-450a-b940-e93020f1ff45
+16:36:57.443 [TestNG-test=test1 ChromeAmzone-1] INFO  com.artoftesting.base.TestBase - Window is switched to c877f7f5-c7b0-49a1-ba2c-20aec04426a0
+16:37:43.056 [TestNG-test=test2 FirefoxAmzone-1] INFO  com.artoftesting.base.TestBase - Window is switched to e172be29-6770-492f-865a-a3b2bc420c66
+16:42:59.255 [TestNG-test=test1 ChromeAmzone-1] INFO  com.artoftesting.base.TestBase - Window is switched to 3C24DBE9B608EFE8B8A51548A066CB5D
+16:44:24.975 [TestNG-test=test1 ChromeAmzone-1] INFO  com.artoftesting.base.TestBase - Window is switched to 9CE18E7B645D27571AE32129BC3A2AC1
+16:46:00.195 [TestNG-test=test1 firefoxAmzone-1] INFO  com.artoftesting.base.TestBase - Window is switched to 8c70b247-a6cb-44e0-9b53-cfb7fbce6753
+16:54:07.834 [TestNG-tests-1] INFO  com.artoftesting.base.TestBase - Window is switched to 2d235e33-26b0-4339-a685-bd37627fb046
+22:17:02.263 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+22:32:07.543 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+22:32:16.924 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+22:32:30.578 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+22:33:42.233 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+22:34:36.784 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+20:10:23.989 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+11:39:14.111 [TestNG-tests-1] INFO  com.artoftesting.base.TestBase - Window is switched to 2b694abb-e5a6-4629-b1bd-45722b839273
+11:45:00.098 [TestNG-tests-1] INFO  com.artoftesting.base.TestBase - Window is switched to 51e1a722-4d1f-4c57-8119-25f8259b94db
+12:00:03.817 [TestNG-tests-1] INFO  com.artoftesting.base.TestBase - Window is switched to 8ebefba7-a329-4c00-b2c0-54dc93c7ccec
+13:25:16.874 [TestNG-tests-1] INFO  com.artoftesting.base.TestBase - Window is switched to 73f9bb36-45dc-4410-bc79-ade8bfcbf274
+13:28:18.962 [TestNG-tests-1] INFO  com.artoftesting.base.TestBase - Window is switched to bb6eaaea-65e5-4fc5-a0ea-72aba3e48429
+15:45:26.031 [TestNG-tests-1] INFO  com.artoftesting.base.TestBase - Window is switched to 8a207722-bb07-4d44-abaf-6dc1e4e78bad
+16:23:10.460 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+16:23:11.017 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+16:23:15.184 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Amazon.in
+16:23:55.703 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+16:23:55.754 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+16:24:16.964 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+16:27:47.785 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+16:27:47.965 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+16:27:58.934 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+16:37:28.808 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+16:37:28.970 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+16:37:29.106 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+16:37:40.251 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+16:37:47.138 [main] INFO  com.artoftesting.base.TestBase - user is clicked on By.xpath: //*[@id='personal-insurance']/div[1]/a[3]
+16:42:44.736 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+16:42:44.884 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+16:42:44.949 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+16:42:55.775 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+16:43:02.936 [main] INFO  com.artoftesting.base.TestBase - user is clicked on By.xpath: //*[@id='personal-insurance']/div[1]/a[3]
+16:49:34.159 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+16:49:34.528 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+16:49:34.571 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+16:49:46.756 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+16:49:52.021 [main] INFO  com.artoftesting.base.TestBase - user is clicked on By.xpath: //*[@id='personal-insurance']/div[1]/a[3]
+16:56:25.882 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+16:56:26.114 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+16:56:26.283 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+17:01:24.580 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+17:01:24.672 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+17:01:24.720 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+17:07:16.641 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+17:07:16.688 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+17:07:16.736 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+17:23:40.270 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+17:23:41.019 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+17:23:41.052 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+17:29:50.412 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+17:29:50.614 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+17:29:50.861 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+17:31:47.500 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+17:31:47.547 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+17:31:47.595 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+17:33:27.887 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+17:33:27.952 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+17:33:27.990 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+17:35:46.446 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+17:35:46.540 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+17:35:46.585 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+17:39:18.513 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+17:39:18.665 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+17:39:18.791 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+17:41:19.277 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+17:41:19.406 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+17:41:19.668 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+17:47:50.009 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+17:47:57.639 [main] INFO  com.artoftesting.base.TestBase - user is clicked on By.xpath: //*[@id='personal-insurance']/div[1]/a[3]
+17:55:44.575 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+17:55:50.907 [main] INFO  com.artoftesting.base.TestBase - user is clicked on By.xpath: //*[@id='personal-insurance']/div[1]/a[3]
+17:59:24.598 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+17:59:29.179 [main] INFO  com.artoftesting.base.TestBase - user is clicked on By.xpath: //*[@id='personal-insurance']/div[1]/a[3]
+18:12:29.316 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+18:12:34.087 [main] INFO  com.artoftesting.base.TestBase - user is clicked on By.xpath: //*[@id='personal-insurance']/div[1]/a[3]
+18:14:31.553 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+18:14:32.147 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+18:14:32.199 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+18:14:43.061 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+18:14:50.303 [main] INFO  com.artoftesting.base.TestBase - user is clicked on By.xpath: //*[@id='personal-insurance']/div[1]/a[3]
+16:30:23.487 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+16:30:28.519 [main] INFO  com.artoftesting.base.TestBase - user is clicked on By.xpath: //*[@id='personal-insurance']/div[1]/a[3]
+16:42:26.279 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+16:42:31.699 [main] INFO  com.artoftesting.base.TestBase - user is clicked on By.xpath: //*[@id='personal-insurance']/div[1]/a[3]
+16:43:33.281 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+16:43:38.161 [main] INFO  com.artoftesting.base.TestBase - user is clicked on By.xpath: //*[@id='personal-insurance']/div[1]/a[3]
+16:47:15.222 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+16:47:20.254 [main] INFO  com.artoftesting.base.TestBase - user is clicked on By.xpath: //*[@id='personal-insurance']/div[1]/a[3]
+20:20:21.504 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+20:20:28.751 [main] INFO  com.artoftesting.base.TestBase - user is clicked on By.xpath: //*[@id='personal-insurance']/div[1]/a[3]
+20:21:23.996 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+20:21:31.163 [main] INFO  com.artoftesting.base.TestBase - user is clicked on By.xpath: //*[@id='personal-insurance']/div[1]/a[3]
+20:24:40.926 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+20:24:46.511 [main] INFO  com.artoftesting.base.TestBase - user is clicked on By.xpath: //*[@id='personal-insurance']/div[1]/a[3]
+12:19:31.994 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+12:19:41.422 [main] INFO  com.artoftesting.base.TestBase - user is clicked on By.xpath: //*[@id='personal-insurance']/div[1]/a[3]
+12:23:39.989 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+12:23:47.061 [main] INFO  com.artoftesting.base.TestBase - user is clicked on By.xpath: //*[@id='personal-insurance']/div[1]/a[3]
+12:26:35.414 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+12:26:41.269 [main] INFO  com.artoftesting.base.TestBase - user is clicked on By.xpath: //*[@id='personal-insurance']/div[1]/a[3]
+12:29:43.557 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+12:29:48.838 [main] INFO  com.artoftesting.base.TestBase - user is clicked on By.xpath: //*[@id='personal-insurance']/div[1]/a[3]
+12:53:26.476 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+12:53:31.892 [main] INFO  com.artoftesting.base.TestBase - user is clicked on By.xpath: //*[@id='personal-insurance']/div[1]/a[3]
+12:56:53.147 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+12:56:58.395 [main] INFO  com.artoftesting.base.TestBase - user is clicked on By.xpath: //*[@id='personal-insurance']/div[1]/a[3]
+13:10:31.015 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+13:10:36.723 [main] INFO  com.artoftesting.base.TestBase - user is clicked on By.xpath: //*[@id='personal-insurance']/div[1]/a[3]
+13:24:17.071 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+13:24:23.423 [main] INFO  com.artoftesting.base.TestBase - user is clicked on By.xpath: //*[@id='personal-insurance']/div[1]/a[3]
+13:26:51.170 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+13:26:57.557 [main] INFO  com.artoftesting.base.TestBase - user is clicked on By.xpath: //*[@id='personal-insurance']/div[1]/a[3]
+13:32:38.046 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+13:32:43.106 [main] INFO  com.artoftesting.base.TestBase - user is clicked on By.xpath: //*[@id='personal-insurance']/div[1]/a[3]
+13:34:30.586 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+13:34:35.758 [main] INFO  com.artoftesting.base.TestBase - user is clicked on By.xpath: //*[@id='personal-insurance']/div[1]/a[3]
+13:41:22.670 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+13:41:28.767 [main] INFO  com.artoftesting.base.TestBase - user is clicked on By.xpath: //*[@id='personal-insurance']/div[1]/a[3]
+13:43:11.278 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+13:43:16.727 [main] INFO  com.artoftesting.base.TestBase - user is clicked on By.xpath: //*[@id='personal-insurance']/div[1]/a[3]
+13:48:10.103 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+13:48:15.634 [main] INFO  com.artoftesting.base.TestBase - user is clicked on By.xpath: //*[@id='personal-insurance']/div[1]/a[3]
+08:42:58.921 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+08:43:06.095 [main] INFO  com.artoftesting.base.TestBase - user is clicked on By.xpath: //*[@id='personal-insurance']/div[1]/a[3]
+09:23:25.411 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+09:23:25.580 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+09:23:25.665 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+09:23:36.907 [main] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+09:23:42.825 [main] INFO  com.artoftesting.base.TestBase - user is clicked on By.xpath: //*[@id='personal-insurance']/div[1]/a[3]
+09:29:37.358 [TestNG-tests-1] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+09:29:37.868 [TestNG-tests-1] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+09:29:38.339 [TestNG-tests-1] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+09:29:55.517 [TestNG-tests-1] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+09:46:36.736 [TestNG-test=Test-2] INFO  com.artoftesting.base.TestBase - The title of the page is Compare & Buy/Renew Insurance Policy - Car, Health, Life, Bike - Elephant.in
+09:46:43.645 [TestNG-test=Test-2] INFO  com.artoftesting.base.TestBase - The title of the page is Insurtech Consulting and Advisory Platform - Elephant.in
+09:46:43.726 [TestNG-test=Test-3] INFO  com.artoftesting.base.TestBase - The title of the page is Insurtech Consulting and Advisory Platform - Elephant.in
+09:46:44.842 [TestNG-test=Test-2] INFO  com.artoftesting.base.TestBase - The title of the page is Insurtech Consulting and Advisory Platform - Elephant.in
